@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biodiversity Ecology Map — Claimed vs Actual</title>
+<meta name="description" content="Open database of species and ecosystem gaps: endangered species, habitat loss, deforestation. Verified via IUCN, WWF, satellite data.">
+<link rel="icon" href="bio-icon-loss.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="marquee marquee-top">
+  <div class="marquee-content">
+    <span>🦁 1 MILLION SPECIES UNDER THREAT (IUCN)</span>
+    <span>🌍 WWF: 69-85% POPULATION DECLINE</span>
+    <span>🐘 SAVING ECOSYSTEM SERVICES: $44 TRILLION/YEAR</span>
+    <span>🌳 GLOBAL FOREST WATCH: LIVE DATA</span>
+    <span>🔴 CLAIMED VS 🟢 ACTUAL</span>
+    <span>🔗 ECOLOGYOILGAZ.GITHUB.IO/BIODIVERSITY/</span>
+  </div>
+</div>
+
+<canvas id="floating-canvas"></canvas>
+<canvas id="pulse-canvas"></canvas>
+<canvas id="cursor-glow"></canvas>
+
+<header>
+  <div class="logo"><img src="bio-logo.png" alt="Logo"> Biodiversity Map</div>
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="map.html">Map</a>
+    <a href="solutions.html">Solutions</a>
+    <a href="help.html">🐾 Save Animal</a>
+    <a href="rwa.html">RWA</a>
+    <a href="eco-token.html">ECO Token</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="tokens.html">Tokens & Pay</a>
+    <a href="treasury.html">Treasury</a>
+    <a href="signal.html">Signal</a>
+    <a href="response.html">Right of Reply</a>
+    <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">🌙 Night</button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Biodiversity: <span class="red">Claimed</span> vs <span class="green">Actual</span></h1>
+    <p>Open database of endangered species, habitat loss, deforestation, and protected areas. Verified via IUCN, WWF, and satellite data. No source — no publication.</p>
+  </section>
+
+  <section id="live-counters"></section>
+  <section class="stats" id="stats"></section>
+  
+  <div class="filters">
+    <select id="filter-status">
+      <option value="">All statuses</option>
+      <option value="red">🔴 Gap confirmed</option>
+      <option value="green">🟢 Verified</option>
+      <option value="gray">⚫ Pending</option>
+    </select>
+    <select id="filter-region">
+      <option value="">All regions</option>
+      <option>Africa</option><option>Asia</option><option>Central Asia</option>
+      <option>Europe</option><option>North America</option><option>South America</option>
+      <option>Oceania</option><option>Middle East</option><option>Global</option>
+    </select>
+    <input id="filter-search" type="search" placeholder="Search species, region...">
+  </div>
+  
+  <div class="legend">
+    <span><i class="dot red"></i> 🔴 Gap confirmed</span>
+    <span><i class="dot green"></i> 🟢 Verified</span>
+    <span><i class="dot gray"></i> ⚫ Pending verification</span>
+  </div>
+  
+  <section id="cards" class="grid"></section>
+  <div id="pagination" class="pagination"></div>
+
+  <section class="detail-block" style="border-left: 4px solid var(--green); margin-top: 50px;">
+    <h2>Central Asia Biodiversity Reports</h2>
+    <table style="width:100%;">
+      <thead><tr><th>Country / Species</th><th>Focus</th><th>Loss (USD)</th><th>Report</th></tr></thead>
+      <tbody>
+        <tr><td>Uzbekistan — Aral Sea</td><td>Ecosystem collapse, tugai forests</td><td>$10B</td><td><a href="report-bio-uz.html" class="btn-primary" style="padding:4px 10px;font-size:12px;margin-top:0;">Read Report →</a></td></tr>
+        <tr><td>Kazakhstan — Saiga Antelope</td><td>Mass die-offs, poaching</td><td>$200M</td><td><a href="report-bio-kz.html" class="btn-primary" style="padding:4px 10px;font-size:12px;margin-top:0;">Read Report →</a></td></tr>
+        <tr><td>Kyrgyzstan — Snow Leopard</td><td>Habitat loss, prey decline</td><td>$150M</td><td><a href="report-bio-kg.html" class="btn-primary" style="padding:4px 10px;font-size:12px;margin-top:0;">Read Report →</a></td></tr>
+        <tr><td>Tajikistan — Pamir Ecosystems</td><td>Glacier melt, habitat shift</td><td>$500M</td><td><a href="report-bio-tj.html" class="btn-primary" style="padding:4px 10px;font-size:12px;margin-top:0;">Read Report →</a></td></tr>
+        <tr><td>Turkmenistan — Data Gap</td><td>No public biodiversity data</td><td>$100M (low conf.)</td><td><a href="report-bio-tm.html" class="btn-primary" style="padding:4px 10px;font-size:12px;margin-top:0;">Read Report →</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section style="text-align:center; margin-top:40px;">
+    <a href="help.html" class="btn-primary" style="background:linear-gradient(135deg,var(--teal),var(--green));">🐾 Save an Animal — Interactive →</a>
+  </section>
+</main>
+
+<footer>
+  <p>Contact: <a href="mailto:ecologyoilgaz@gmail.com">ecologyoilgaz@gmail.com</a> ·
+    <a href="https://ecologyoilgaz.github.io/oil/">Oil</a> ·
+    <a href="https://ecologyoilgaz.github.io/water/">Water</a> ·
+    <a href="https://ecologyoilgaz.github.io/industry/">Industry</a> ·
+    <a href="https://ecologyoilgaz.github.io/energy/">Energy</a> ·
+    <a href="https://ecologyoilgaz.github.io/waste/">Waste</a> ·
+    <a href="https://ecologyoilgaz.github.io/agriculture/">Agriculture</a> ·
+    <a href="https://ecologyoilgaz.github.io/transport/">Transport</a> ·
+    <a href="https://ecologyoilgaz.github.io/air/">Air</a> ·
+    <a href="https://ecologyoilgaz.github.io/toxic/">Toxic</a> ·
+    <a href="https://ecologyoilgaz.github.io/carbon/">Carbon</a>
+  </p>
+</footer>
+
+<div class="marquee marquee-bottom">
+  <div class="marquee-content">
+    <span>🐾 EVERY SPECIES MATTERS</span>
+    <span>🌍 9 SECTORS · 40+ SPECIES TRACKED</span>
+    <span>📡 VERIFIED VIA IUCN, WWF, SENTINEL-2</span>
+    <span>💰 FUND HABITAT RESTORATION WITH €ECO AND €GREEN</span>
+    <span>🔗 ECOLOGYOILGAZ.GITHUB.IO/BIODIVERSITY/</span>
+  </div>
+</div>
+
+<script src="counter.js"></script>
+<script src="app.js"></script>
+
+<script>
+// === DAY/NIGHT ===
+function toggleTheme() {
+  const body = document.body;
+  const btn = document.getElementById('themeToggle');
+  body.classList.toggle('day-mode');
+  const isDay = body.classList.contains('day-mode');
+  btn.textContent = isDay ? '☀️ Day' : '🌙 Night';
+  localStorage.setItem('bio-theme', isDay ? 'day' : 'night');
+}
+(function() {
+  const saved = localStorage.getItem('bio-theme');
+  if (saved === 'day') {
+    document.body.classList.add('day-mode');
+    const btn = document.getElementById('themeToggle');
+    if (btn) btn.textContent = '☀️ Day';
+  }
+})();
+
+// === FLOATING GEOMETRIC SHAPES (leaves, wings, paw prints) ===
+(function() {
+  const canvas = document.getElementById('floating-canvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let W, H;
+  function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
+  resize();
+  window.addEventListener('resize', resize);
+
+  const COLORS = ['#3DFF8A', '#3DFFD4', '#3DC8FF', '#D4FF3D', '#FFD93D'];
+  const SHAPES = ['leaf', 'wing', 'diamond', 'circle'];
+  const items = [];
+  for (let i = 0; i < 30; i++) {
+    items.push({
+      x: Math.random() * W, y: Math.random() * H,
+      vx: (Math.random() - 0.5) * 0.4, vy: (Math.random() - 0.5) * 0.4,
+      size: Math.random() * 18 + 8,
+      rot: Math.random() * Math.PI * 2, rotSpeed: (Math.random() - 0.5) * 0.02,
+      color: COLORS[Math.floor(Math.random() * COLORS.length)],
+      shape: SHAPES[Math.floor(Math.random() * SHAPES.length)],
+      alpha: Math.random() * 0.4 + 0.15
+    });
+  }
+  function drawShape(shape, x, y, size, rot) {
+    ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.beginPath();
+    if (shape === 'leaf') {
+      ctx.ellipse(0, 0, size/2, size/4, 0, 0, Math.PI * 2);
+    } else if (shape === 'wing') {
+      ctx.moveTo(0, 0);
+      ctx.quadraticCurveTo(size/2, -size/2, size, 0);
+      ctx.quadraticCurveTo(size/2, size/2, 0, 0);
+    } else if (shape === 'diamond') {
+      ctx.moveTo(0, -size/2); ctx.lineTo(size/2, 0); ctx.lineTo(0, size/2); ctx.lineTo(-size/2, 0); ctx.closePath();
+    } else {
+      ctx.arc(0, 0, size/2, 0, Math.PI * 2);
+    }
+    ctx.restore();
+  }
+  function draw() {
+    ctx.clearRect(0, 0, W, H);
+    items.forEach(p => {
+      p.x += p.vx; p.y += p.vy; p.rot += p.rotSpeed;
+      if (p.x < -50) p.x = W + 50; if (p.x > W + 50) p.x = -50;
+      if (p.y < -50) p.y = H + 50; if (p.y > H + 50) p.y = -50;
+      ctx.save(); ctx.globalAlpha = p.alpha; ctx.shadowColor = p.color; ctx.shadowBlur = 20;
+      ctx.strokeStyle = p.color; ctx.lineWidth = 1.5;
+      drawShape(p.shape, p.x, p.y, p.size, p.rot); ctx.stroke(); ctx.restore();
+    });
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+// === PULSE (life heartbeat) ===
+(function() {
+  const canvas = document.getElementById('pulse-canvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let W, H;
+  function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
+  resize(); window.addEventListener('resize', resize);
+  let t = 0;
+  function draw() {
+    ctx.clearRect(0, 0, W, H);
+    ctx.strokeStyle = 'rgba(61,255,138,0.5)'; ctx.lineWidth = 1.5;
+    ctx.shadowColor = '#3DFF8A'; ctx.shadowBlur = 15;
+    ctx.beginPath();
+    const baseY = H * 0.85; const amplitude = H * 0.04;
+    for (let x = 0; x < W; x += 4) {
+      const phase = (x / W) * Math.PI * 2 * 3 + t;
+      let y = baseY;
+      const spike = Math.sin(phase) > 0.95 ? -amplitude * 3 : 0;
+      const wave = Math.sin(phase) * amplitude * 0.3;
+      y += wave + spike;
+      if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.stroke(); t += 0.03; requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+// === CURSOR GLOW ===
+(function() {
+  const canvas = document.getElementById('cursor-glow');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let W, H;
+  function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
+  resize(); window.addEventListener('resize', resize);
+  let mx = -100, my = -100; const trail = [];
+  document.addEventListener('mousemove', (e) => {
+    mx = e.clientX; my = e.clientY;
+    trail.push({ x: mx, y: my, life: 1 });
+    if (trail.length > 30) trail.shift();
+  });
+  function draw() {
+    ctx.clearRect(0, 0, W, H);
+    for (let i = 0; i < trail.length; i++) {
+      const p = trail[i]; p.life *= 0.95; const r = p.life * 30;
+      const grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, r);
+      grad.addColorStop(0, `rgba(61,255,138,${p.life * 0.5})`);
+      grad.addColorStop(1, 'rgba(61,255,138,0)');
+      ctx.fillStyle = grad; ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, Math.PI * 2); ctx.fill();
+    }
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+</script>
+
+</body>
+</html>
