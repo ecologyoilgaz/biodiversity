@@ -1,0 +1,488 @@
+{
+  "meta": {"count": 42, "updated": "2026-11-28", "currency": "USD"},
+  "objects": {
+    "saiga-kazakhstan": {
+      "title": "Saiga Antelope Mass Die-off — Kazakhstan",
+      "country": "Kazakhstan", "region": "Central Asia", "lat": 47.0, "lon": 62.0, "status": "red",
+      "claimed": "Stable population",
+      "actual": "Mass die-offs (200,000+ in 2015); poaching for horns; habitat loss ",
+      "gap": "Recurrent mortality events",
+      "financial_impact": {"loss_usd": 200000000, "description": "Biodiversity loss", "formula": "Ecosystem valuation (estimate)"},
+      "solutions": [
+        {"name": "Anti-poaching patrols", "type": "Fast", "effect": "Reduce poaching", "cost": "$10M"},
+        {"name": "Disease monitoring", "type": "Medium", "effect": "Early warning", "cost": "$5M"}
+      ],
+      "sources": ["IUCN 2024", "WWF Central Asia"], "companies": ["Government of Kazakhstan"],
+      "documents": []
+    },
+    "snow-leopard-kyrgyzstan": {
+      "title": "Snow Leopard Habitat Loss — Kyrgyzstan",
+      "country": "Kyrgyzstan", "region": "Central Asia", "lat": 42.0, "lon": 78.0, "status": "red",
+      "claimed": "Protected areas",
+      "actual": "Habitat fragmentation; prey decline; human-wildlife conflict ",
+      "gap": "Shrinking habitat",
+      "financial_impact": {"loss_usd": 150000000, "description": "Biodiversity loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Corridor protection", "type": "Medium", "effect": "Connect habitats", "cost": "$20M"},
+        {"name": "Community compensation", "type": "Fast", "effect": "Reduce conflict", "cost": "$5M"}
+      ],
+      "sources": ["IUCN 2024", "Snow Leopard Trust"], "companies": ["Government of Kyrgyzstan"],
+      "documents": []
+    },
+    "aral-tugai-uzbekistan": {
+      "title": "Tugai Forest Loss — Uzbekistan",
+      "country": "Uzbekistan", "region": "Central Asia", "lat": 43.5, "lon": 59.0, "status": "red",
+      "claimed": "Restoration programs",
+      "actual": "Tugai forests around Aral Sea severely degraded; loss of riparian ecosystems ",
+      "gap": "Ecosystem collapse",
+      "financial_impact": {"loss_usd": 10000000000, "description": "Long-term damage", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Reforestation with native species", "type": "Long", "effect": "Restore habitat", "cost": "$500M"}
+      ],
+      "sources": ["UNEP", "IUCN"], "companies": ["IFAS"],
+      "documents": []
+    },
+    "pamir-glacier-tajikistan": {
+      "title": "Pamir Glacier Melt — Tajikistan",
+      "country": "Tajikistan", "region": "Central Asia", "lat": 38.8, "lon": 72.0, "status": "red",
+      "claimed": "Climate adaptation",
+      "actual": "Rapid glacier loss; habitat shift for alpine species ",
+      "gap": "Water and habitat threat",
+      "financial_impact": {"loss_usd": 500000000, "description": "Ecosystem and water", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Monitoring network", "type": "Fast", "effect": "Early warning", "cost": "$5M"}
+      ],
+      "sources": ["IPCC", "UNEP"], "companies": ["Government of Tajikistan"],
+      "documents": []
+    },
+    "turkmenistan-biodiversity-gap": {
+      "title": "Biodiversity Data Gap — Turkmenistan",
+      "country": "Turkmenistan", "region": "Central Asia", "lat": 37.95, "lon": 58.38, "status": "red",
+      "claimed": "Not disclosed",
+      "actual": "No public biodiversity data; opacity is a gap in itself ",
+      "gap": "Data scarcity",
+      "financial_impact": {"loss_usd": 100000000, "description": "Low confidence", "formula": "Estimate"},
+      "solutions": [
+        {"name": "Public inventory", "type": "Fast", "effect": "Transparency", "cost": "$5M"}
+      ],
+      "sources": ["EcoAudit CA"], "companies": ["Government of Turkmenistan"],
+      "documents": []
+    },
+    "amazon-deforestation": {
+      "title": "Amazon Deforestation — Brazil",
+      "country": "Brazil", "region": "South America", "lat": -3.5, "lon": -62.0, "status": "red",
+      "claimed": "Reduction targets",
+      "actual": "Deforestation continues; biodiversity loss; 17% of forest lost ",
+      "gap": "Habitat destruction",
+      "financial_impact": {"loss_usd": 50000000000, "description": "Ecosystem services loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Enforcement of protected areas", "type": "Fast", "effect": "Reduce clearing", "cost": "$1B"}
+      ],
+      "sources": ["INPE", "Global Forest Watch"], "companies": ["Various"],
+      "documents": []
+    },
+    "congo-basin": {
+      "title": "Congo Basin Deforestation — DRC",
+      "country": "DRC", "region": "Africa", "lat": -2.0, "lon": 23.0, "status": "red",
+      "claimed": "Sustainable logging",
+      "actual": "Second-largest rainforest; logging and agriculture pressure ",
+      "gap": "Habitat loss",
+      "financial_impact": {"loss_usd": 20000000000, "description": "Ecosystem loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Protected area expansion", "type": "Medium", "effect": "Preserve habitat", "cost": "$500M"}
+      ],
+      "sources": ["Global Forest Watch", "WWF"], "companies": ["Various"],
+      "documents": []
+    },
+    "borneo-orangutan": {
+      "title": "Orangutan Habitat Loss — Borneo",
+      "country": "Indonesia/Malaysia", "region": "Asia", "lat": 0.0, "lon": 114.0, "status": "red",
+      "claimed": "Sustainability commitments",
+      "actual": "Palm oil expansion; habitat loss; population decline ",
+      "gap": "Habitat destruction",
+      "financial_impact": {"loss_usd": 10000000000, "description": "Species loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Palm oil certification", "type": "Medium", "effect": "Reduce clearing", "cost": "$1B"}
+      ],
+      "sources": ["IUCN", "WWF"], "companies": ["Palm oil companies"],
+      "documents": []
+    },
+    "sumatra-tiger": {
+      "title": "Sumatran Tiger Habitat Loss — Indonesia",
+      "country": "Indonesia", "region": "Asia", "lat": -0.5, "lon": 101.5, "status": "red",
+      "claimed": "Protected areas",
+      "actual": "Fewer than 400 remain; deforestation for palm oil and pulp ",
+      "gap": "Critical endangerment",
+      "financial_impact": {"loss_usd": 5000000000, "description": "Species loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Anti-poaching and habitat protection", "type": "Medium", "effect": "Preserve species", "cost": "$100M"}
+      ],
+      "sources": ["IUCN", "WWF"], "companies": ["Various"],
+      "documents": []
+    },
+    "great-barrier-reef": {
+      "title": "Great Barrier Reef Bleaching — Australia",
+      "country": "Australia", "region": "Oceania", "lat": -18.0, "lon": 147.0, "status": "red",
+      "claimed": "Reef protection",
+      "actual": "Mass bleaching events; coral cover decline; ocean warming ",
+      "gap": "Coral reef collapse",
+      "financial_impact": {"loss_usd": 50000000000, "description": "Ecosystem and tourism loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Coral restoration", "type": "Medium", "effect": "Replant corals", "cost": "$500M"}
+      ],
+      "sources": ["AIMS", "IUCN"], "companies": ["Various"],
+      "documents": []
+    },
+    "african-elephant": {
+      "title": "African Elephant Decline — Africa",
+      "country": "Multiple", "region": "Africa", "lat": -10.0, "lon": 25.0, "status": "red",
+      "claimed": "Anti-poaching success",
+      "actual": "Population decline from poaching and habitat loss; 415,000 remain ",
+      "gap": "Species decline",
+      "financial_impact": {"loss_usd": 10000000000, "description": "Ecosystem loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Anti-poaching units", "type": "Fast", "effect": "Reduce poaching", "cost": "$200M"}
+      ],
+      "sources": ["IUCN", "WWF"], "companies": ["Various"],
+      "documents": []
+    },
+    "polar-bear-arctic": {
+      "title": "Polar Bear Habitat Loss — Arctic",
+      "country": "Multiple", "region": "Global", "lat": 75.0, "lon": -40.0, "status": "red",
+      "claimed": "Climate adaptation",
+      "actual": "Sea ice loss; habitat shrinking; population decline ",
+      "gap": "Climate-driven habitat loss",
+      "financial_impact": {"loss_usd": 5000000000, "description": "Species loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Climate action (global)", "type": "Long", "effect": "Reduce warming", "cost": "Policy"}
+      ],
+      "sources": ["IUCN", "WWF"], "companies": ["Various"],
+      "documents": []
+    },
+    "vaquita-mexico": {
+      "title": "Vaquita Near Extinction — Mexico",
+      "country": "Mexico", "region": "North America", "lat": 31.0, "lon": -114.5, "status": "red",
+      "claimed": "Gillnet ban",
+      "actual": "Fewer than 10 individuals remain; illegal gillnet fishing ",
+      "gap": "Critical endangerment",
+      "financial_impact": {"loss_usd": 1000000000, "description": "Species loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Gillnet enforcement", "type": "Fast", "effect": "Stop bycatch", "cost": "$50M"}
+      ],
+      "sources": ["IUCN", "WWF"], "companies": ["Various"],
+      "documents": []
+    },
+    "rhino-south-africa": {
+      "title": "Rhino Poaching — South Africa",
+      "country": "South Africa", "region": "Africa", "lat": -24.0, "lon": 31.0, "status": "red",
+      "claimed": "Anti-poaching success",
+      "actual": "Poaching continues; habitat loss ",
+      "gap": "Species decline",
+      "financial_impact": {"loss_usd": 3000000000, "description": "Species loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Anti-poaching technology", "type": "Fast", "effect": "Reduce poaching", "cost": "$100M"}
+      ],
+      "sources": ["IUCN", "WWF"], "companies": ["Various"],
+      "documents": []
+    },
+    "mangrove-loss": {
+      "title": "Mangrove Loss — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Restoration commitments",
+      "actual": "50% of mangroves lost; coastal protection and biodiversity decline ",
+      "gap": "Habitat loss",
+      "financial_impact": {"loss_usd": 20000000000, "description": "Coastal ecosystem loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Mangrove restoration", "type": "Medium", "effect": "Restore coast", "cost": "$2B"}
+      ],
+      "sources": ["Global Mangrove Watch", "IUCN"], "companies": ["Various"],
+      "documents": []
+    },
+    "coral-triangle": {
+      "title": "Coral Triangle Degradation — SE Asia",
+      "country": "Multiple", "region": "Asia", "lat": 0.0, "lon": 120.0, "status": "red",
+      "claimed": "Marine protected areas",
+      "actual": "Overfishing, blast fishing, bleaching ",
+      "gap": "Coral degradation",
+      "financial_impact": {"loss_usd": 30000000000, "description": "Marine ecosystem loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Marine protection enforcement", "type": "Medium", "effect": "Reduce damage", "cost": "$500M"}
+      ],
+      "sources": ["IUCN", "WWF"], "companies": ["Various"],
+      "documents": []
+    },
+    "amur-tiger": {
+      "title": "Amur Tiger Habitat — Russia/China",
+      "country": "Russia/China", "region": "Asia", "lat": 45.0, "lon": 135.0, "status": "red",
+      "claimed": "Protection programs",
+      "actual": "Habitat fragmentation; poaching ",
+      "gap": "Habitat loss",
+      "financial_impact": {"loss_usd": 2000000000, "description": "Species loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Corridor protection", "type": "Medium", "effect": "Connect habitat", "cost": "$100M"}
+      ],
+      "sources": ["IUCN", "WWF"], "companies": ["Various"],
+      "documents": []
+    },
+    "mediterranean-monk-seal": {
+      "title": "Mediterranean Monk Seal — Endangered",
+      "country": "Multiple", "region": "Europe", "lat": 37.0, "lon": 25.0, "status": "red",
+      "claimed": "Protected areas",
+      "actual": "Fewer than 700 remain; habitat loss and fishing nets ",
+      "gap": "Critical endangerment",
+      "financial_impact": {"loss_usd": 500000000, "description": "Species loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Protected marine areas", "type": "Medium", "effect": "Preserve habitat", "cost": "$50M"}
+      ],
+      "sources": ["IUCN", "WWF"], "companies": ["Various"],
+      "documents": []
+    },
+    "gorilla-central-africa": {
+      "title": "Gorilla Habitat Loss — Central Africa",
+      "country": "Multiple", "region": "Africa", "lat": 0.0, "lon": 20.0, "status": "red",
+      "claimed": "Conservation programs",
+      "actual": "Habitat loss from mining and logging ",
+      "gap": "Habitat destruction",
+      "financial_impact": {"loss_usd": 3000000000, "description": "Species loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Protected area expansion", "type": "Medium", "effect": "Preserve habitat", "cost": "$200M"}
+      ],
+      "sources": ["IUCN", "WWF"], "companies": ["Various"],
+      "documents": []
+    },
+    "gharial-india": {
+      "title": "Gharial Conservation — India",
+      "country": "India", "region": "Asia", "lat": 26.0, "lon": 80.0, "status": "red",
+      "claimed": "Breeding programs",
+      "actual": "Habitat loss; fishing nets; few thousand remain ",
+      "gap": "Species decline",
+      "financial_impact": {"loss_usd": 200000000, "description": "Species loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "River restoration", "type": "Medium", "effect": "Restore habitat", "cost": "$50M"}
+      ],
+      "sources": ["IUCN"], "companies": ["Various"],
+      "documents": []
+    },
+    "sea-turtle-global": {
+      "title": "Sea Turtle Decline — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Protection programs",
+      "actual": "Plastic, bycatch, coastal development ",
+      "gap": "Species decline",
+      "financial_impact": {"loss_usd": 5000000000, "description": "Marine ecosystem loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Bycatch reduction", "type": "Fast", "effect": "Reduce deaths", "cost": "$100M"}
+      ],
+      "sources": ["IUCN", "WWF"], "companies": ["Various"],
+      "documents": []
+    },
+    "cheetah-decline": {
+      "title": "Cheetah Decline — Africa/Asia",
+      "country": "Multiple", "region": "Africa/Asia", "lat": 0.0, "lon": 30.0, "status": "red",
+      "claimed": "Protection programs",
+      "actual": "Fewer than 7,000 remain; habitat loss and human conflict ",
+      "gap": "Species decline",
+      "financial_impact": {"loss_usd": 1000000000, "description": "Species loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Corridor protection", "type": "Medium", "effect": "Connect habitat", "cost": "$100M"}
+      ],
+      "sources": ["IUCN", "WWF"], "companies": ["Various"],
+      "documents": []
+    },
+    "seagrass-meadows": {
+      "title": "Seagrass Meadow Loss — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Marine protection",
+      "actual": "Seagrass loss from coastal development and warming ",
+      "gap": "Marine habitat loss",
+      "financial_impact": {"loss_usd": 10000000000, "description": "Coastal ecosystem loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Seagrass restoration", "type": "Medium", "effect": "Restore habitat", "cost": "$1B"}
+      ],
+      "sources": ["IUCN", "UNEP"], "companies": ["Various"],
+      "documents": []
+    },
+    "boreal-forest": {
+      "title": "Boreal Forest Loss — Canada/Russia",
+      "country": "Canada/Russia", "region": "Global", "lat": 60.0, "lon": -100.0, "status": "red",
+      "claimed": "Sustainable forestry",
+      "actual": "Logging, fires, warming; biodiversity loss ",
+      "gap": "Habitat destruction",
+      "financial_impact": {"loss_usd": 30000000000, "description": "Ecosystem services loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Protected areas", "type": "Medium", "effect": "Preserve habitat", "cost": "$2B"}
+      ],
+      "sources": ["Global Forest Watch", "WWF"], "companies": ["Various"],
+      "documents": []
+    },
+    "peatlands-loss": {
+      "title": "Peatland Loss — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Restoration commitments",
+      "actual": "Drainage for agriculture; carbon and biodiversity loss ",
+      "gap": "Habitat loss",
+      "financial_impact": {"loss_usd": 20000000000, "description": "Ecosystem loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Peatland rewetting", "type": "Long", "effect": "Restore habitat", "cost": "$2B"}
+      ],
+      "sources": ["IUCN", "UNEP"], "companies": ["Various"],
+      "documents": []
+    },
+    "wetlands-loss": {
+      "title": "Wetland Loss — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Ramsar Convention",
+      "actual": "35% of wetlands lost since 1970; 87% lost since 1700 ",
+      "gap": "Habitat destruction",
+      "financial_impact": {"loss_usd": 30000000000, "description": "Ecosystem services loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Wetland restoration", "type": "Long", "effect": "Restore habitat", "cost": "$3B"}
+      ],
+      "sources": ["Ramsar Convention", "UNEP"], "companies": ["Various"],
+      "documents": []
+    },
+    "insect-decline": {
+      "title": "Insect Decline — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Pollinator protection",
+      "actual": "40% of insect species declining; pesticides and habitat loss ",
+      "gap": "Pollinator crisis",
+      "financial_impact": {"loss_usd": 500000000000, "description": "Agricultural loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Pesticide reduction", "type": "Medium", "effect": "Protect insects", "cost": "$5B"}
+      ],
+      "sources": ["IUCN", "IPBES"], "companies": ["Various"],
+      "documents": []
+    },
+    "amphibian-crisis": {
+      "title": "Amphibian Crisis — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Conservation programs",
+      "actual": "41% of amphibians threatened; chytrid fungus and habitat loss ",
+      "gap": "Species decline",
+      "financial_impact": {"loss_usd": 10000000000, "description": "Species loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Habitat protection", "type": "Medium", "effect": "Preserve species", "cost": "$500M"}
+      ],
+      "sources": ["IUCN", "AmphibiaWeb"], "companies": ["Various"],
+      "documents": []
+    },
+    "bird-decline": {
+      "title": "Bird Population Decline — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Bird protection",
+      "actual": "3 billion birds lost in North America since 1970; global decline ",
+      "gap": "Species decline",
+      "financial_impact": {"loss_usd": 20000000000, "description": "Species loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Habitat restoration", "type": "Medium", "effect": "Preserve species", "cost": "$1B"}
+      ],
+      "sources": ["IUCN", "BirdLife"], "companies": ["Various"],
+      "documents": []
+    },
+    "global-mammal-decline": {
+      "title": "Mammal Decline — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Conservation success",
+      "actual": "25% of mammal species threatened; habitat loss, hunting ",
+      "gap": "Species decline",
+      "financial_impact": {"loss_usd": 30000000000, "description": "Species loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Protected areas", "type": "Medium", "effect": "Preserve habitat", "cost": "$2B"}
+      ],
+      "sources": ["IUCN"], "companies": ["Various"],
+      "documents": []
+    },
+    "global-fish-decline": {
+      "title": "Fish Population Decline — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Sustainable fishing",
+      "actual": "Overfishing; 34% of fish stocks below biological limits ",
+      "gap": "Stock depletion",
+      "financial_impact": {"loss_usd": 80000000000, "description": "Fisheries loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Fishing quotas", "type": "Fast", "effect": "Recover stocks", "cost": "$1B"}
+      ],
+      "sources": ["FAO", "IUCN"], "companies": ["Various"],
+      "documents": []
+    },
+    "global-reef-fish": {
+      "title": "Reef Fish Decline — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Coral reef protection",
+      "actual": "Overfishing, blast fishing, bleaching ",
+      "gap": "Reef degradation",
+      "financial_impact": {"loss_usd": 30000000000, "description": "Marine ecosystem loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "No-take zones", "type": "Medium", "effect": "Recover fish", "cost": "$500M"}
+      ],
+      "sources": ["IUCN", "WWF"], "companies": ["Various"],
+      "documents": []
+    },
+    "global-pollinators": {
+      "title": "Pollinator Decline — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Pollinator protection",
+      "actual": "Bees and other pollinators declining; 75% of crops depend on them ",
+      "gap": "Pollination crisis",
+      "financial_impact": {"loss_usd": 200000000000, "description": "Agricultural loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Pesticide reduction", "type": "Medium", "effect": "Protect pollinators", "cost": "$3B"}
+      ],
+      "sources": ["IPBES", "FAO"], "companies": ["Various"],
+      "documents": []
+    },
+    "global-soil-biodiversity": {
+      "title": "Soil Biodiversity Loss — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Soil health programs",
+      "actual": "Soil biodiversity declining; intensive agriculture ",
+      "gap": "Soil degradation",
+      "financial_impact": {"loss_usd": 50000000000, "description": "Agricultural loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Regenerative agriculture", "type": "Medium", "effect": "Restore soil", "cost": "$5B"}
+      ],
+      "sources": ["FAO", "IPBES"], "companies": ["Various"],
+      "documents": []
+    },
+    "global-genetic-diversity": {
+      "title": "Genetic Diversity Loss — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Conservation programs",
+      "actual": "Genetic diversity declining; inbreeding depression ",
+      "gap": "Genetic erosion",
+      "financial_impact": {"loss_usd": 10000000000, "description": "Species resilience loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Genetic monitoring", "type": "Fast", "effect": "Preserve diversity", "cost": "$500M"}
+      ],
+      "sources": ["IUCN"], "companies": ["Various"],
+      "documents": []
+    },
+    "global-invasive-species": {
+      "title": "Invasive Species Spread — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Biosecurity",
+      "actual": "Invasive species driving extinctions; trade and climate change ",
+      "gap": "Species displacement",
+      "financial_impact": {"loss_usd": 100000000000, "description": "Ecosystem loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Biosecurity enforcement", "type": "Fast", "effect": "Prevent spread", "cost": "$2B"}
+      ],
+      "sources": ["IUCN", "IPBES"], "companies": ["Various"],
+      "documents": []
+    },
+    "global-fire-regimes": {
+      "title": "Altered Fire Regimes — Global",
+      "country": "Global", "region": "Global", "lat": 0, "lon": 0, "status": "red",
+      "claimed": "Fire management",
+      "actual": "More frequent and intense fires; habitat and carbon loss ",
+      "gap": "Ecosystem transformation",
+      "financial_impact": {"loss_usd": 40000000000, "description": "Ecosystem services loss", "formula": "Ecosystem valuation"},
+      "solutions": [
+        {"name": "Fire prevention and monitoring", "type": "Medium", "effect": "Reduce fires", "cost": "$1B"}
+      ],
+      "sources": ["Global Forest Watch", "IPBES"], "companies": ["Various"],
+      "documents": []
+    }
+  }
+}
